@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueprintAI – Startup Blueprint Generator | Powered by IBM Granite</title>
+  <meta name="description" content="Transform your startup idea into a complete business blueprint using AI. Powered by IBM watsonx.ai and IBM Granite." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet" />
+</head>
+<body class="landing-body">
+
+  <!-- ── NAVBAR ─────────────────────────────────────────────── -->
+  <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+        <div class="brand-icon">
+          <i class="bi bi-lightning-charge-fill"></i>
+        </div>
+        <span class="brand-text">Blueprint<span class="brand-ai">AI</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list fs-4 text-white"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-ghost-outline" id="themeToggle" title="Toggle theme">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <a href="/chat" class="btn btn-primary-gradient btn-sm px-4">
+              <i class="bi bi-stars me-1"></i>Launch App
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO SECTION ────────────────────────────────────────── -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="container position-relative">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-10 col-xl-9">
+
+          <!-- Badge -->
+          <div class="hero-badge" data-aos="fade-down">
+            <span class="badge-dot"></span>
+            <span>Powered by IBM Granite &amp; watsonx.ai</span>
+            <i class="bi bi-chevron-right ms-1"></i>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+            Transform Your
+            <span class="gradient-text">Startup Idea</span>
+            Into a
+            <span class="gradient-text-2">Complete Blueprint</span>
+          </h1>
+
+          <!-- Sub -->
+          <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+            BlueprintAI acts as your <strong>AI-powered startup consultant</strong> — autonomously generating
+            market research, business models, investor pitches, GTM strategies, and more.
+            Save 200+ hours of research in seconds.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-ctas d-flex gap-3 justify-content-center flex-wrap" data-aos="fade-up" data-aos-delay="300">
+            <a href="/chat" class="btn btn-hero-primary">
+              <i class="bi bi-stars me-2"></i>Generate My Blueprint
+              <span class="btn-shine"></span>
+            </a>
+            <a href="#how-it-works" class="btn btn-hero-ghost">
+              <i class="bi bi-play-circle me-2"></i>See How It Works
+            </a>
+          </div>
+
+          <!-- Social Proof -->
+          <div class="hero-social-proof" data-aos="fade-up" data-aos-delay="400">
+            <div class="proof-avatars">
+              <img src="https://i.pravatar.cc/32?img=1" alt="user" />
+              <img src="https://i.pravatar.cc/32?img=2" alt="user" />
+              <img src="https://i.pravatar.cc/32?img=3" alt="user" />
+              <img src="https://i.pravatar.cc/32?img=4" alt="user" />
+              <img src="https://i.pravatar.cc/32?img=5" alt="user" />
+            </div>
+            <span class="proof-text"><strong>2,400+</strong> founders trust BlueprintAI</span>
+          </div>
+
+          <!-- Hero Product Preview -->
+          <div class="hero-preview" data-aos="zoom-in" data-aos-delay="500">
+            <div class="preview-window">
+              <div class="preview-titlebar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="preview-title">BlueprintAI — Startup Blueprint Generator</span>
+              </div>
+              <div class="preview-body">
+                <div class="preview-sidebar">
+                  <div class="preview-sidebar-item active">🚀 AgriTech Blueprint</div>
+                  <div class="preview-sidebar-item">💰 FinTech Blueprint</div>
+                  <div class="preview-sidebar-item">🏥 HealthTech Blueprint</div>
+                  <div class="preview-sidebar-item">📚 EdTech Blueprint</div>
+                </div>
+                <div class="preview-content">
+                  <div class="preview-msg assistant">
+                    <div class="preview-avatar"><i class="bi bi-lightning-charge-fill"></i></div>
+                    <div class="preview-bubble">
+                      <div class="preview-text-line w-100"></div>
+                      <div class="preview-text-line w-75"></div>
+                      <div class="preview-text-line w-90"></div>
+                      <div class="preview-badge-row">
+                        <span class="preview-badge blue">Market Analysis</span>
+                        <span class="preview-badge green">₹2,500 Cr TAM</span>
+                        <span class="preview-badge purple">Score: 87/100</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="preview-input-bar">
+                    <span class="preview-input-text">Analyze my AgriTech startup for crop disease...</span>
+                    <span class="preview-send"><i class="bi bi-send-fill"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS SECTION ───────────────────────────────────────── -->
+  <section class="stats-section py-5">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="stat-icon"><i class="bi bi-lightning-charge"></i></div>
+          <div class="stat-number" data-count="22">22+</div>
+          <div class="stat-label">Analysis Modules</div>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-icon"><i class="bi bi-clock"></i></div>
+          <div class="stat-number" data-count="200">200+</div>
+          <div class="stat-label">Hours Saved</div>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-icon"><i class="bi bi-people"></i></div>
+          <div class="stat-number" data-count="2400">2,400+</div>
+          <div class="stat-label">Blueprints Generated</div>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-icon"><i class="bi bi-cpu"></i></div>
+          <div class="stat-number">IBM</div>
+          <div class="stat-label">Granite AI Powered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES SECTION ────────────────────────────────────── -->
+  <section class="section py-6" id="features">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Everything You Need</span>
+        <h2 class="section-title">Your AI Startup Team</h2>
+        <p class="section-subtitle">BlueprintAI replaces an entire team of consultants, analysts, and advisors</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-blue"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3 class="feature-title">Market Research</h3>
+            <p class="feature-desc">TAM/SAM/SOM analysis, market trends, customer insights, and growth projections for your industry.</p>
+            <div class="feature-tags">
+              <span class="ftag">TAM Analysis</span>
+              <span class="ftag">Market Trends</span>
+              <span class="ftag">Customer ICP</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-purple"><i class="bi bi-diagram-3"></i></div>
+            <h3 class="feature-title">Business Model Canvas</h3>
+            <p class="feature-desc">Complete 9-block BMC with revenue streams, key partnerships, cost structure, and unit economics.</p>
+            <div class="feature-tags">
+              <span class="ftag">9 BMC Blocks</span>
+              <span class="ftag">Unit Economics</span>
+              <span class="ftag">Revenue Model</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-green"><i class="bi bi-shield-check"></i></div>
+            <h3 class="feature-title">SWOT & Risk Analysis</h3>
+            <p class="feature-desc">Comprehensive SWOT with TOWS strategy matrix, risk assessment with mitigation plans.</p>
+            <div class="feature-tags">
+              <span class="ftag">SWOT Matrix</span>
+              <span class="ftag">Risk Rating</span>
+              <span class="ftag">Mitigation Plan</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-orange"><i class="bi bi-building"></i></div>
+            <h3 class="feature-title">Government Schemes</h3>
+            <p class="feature-desc">Navigate Startup India, DPIIT recognition, MSME Udyam, BIRAC, DST grants with step-by-step guides.</p>
+            <div class="feature-tags">
+              <span class="ftag">DPIIT</span>
+              <span class="ftag">Startup India</span>
+              <span class="ftag">MSME/Udyam</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-teal"><i class="bi bi-rocket-takeoff"></i></div>
+            <h3 class="feature-title">Go-To-Market Strategy</h3>
+            <p class="feature-desc">Channel strategy, first 100 customers plan, launch timeline, and marketing budget allocation.</p>
+            <div class="feature-tags">
+              <span class="ftag">GTM Plan</span>
+              <span class="ftag">Launch Timeline</span>
+              <span class="ftag">Marketing Mix</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-card glass-card h-100">
+            <div class="feature-icon icon-red"><i class="bi bi-currency-rupee"></i></div>
+            <h3 class="feature-title">Investor Pitch Ready</h3>
+            <p class="feature-desc">12-slide deck outline, 3-year financial projections, due diligence checklist, and Q&A preparation.</p>
+            <div class="feature-tags">
+              <span class="ftag">Pitch Deck</span>
+              <span class="ftag">Financials</span>
+              <span class="ftag">Due Diligence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ─────────────────────────────────────────── -->
+  <section class="how-section py-6 section-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Simple Process</span>
+        <h2 class="section-title">How BlueprintAI Works</h2>
+        <p class="section-subtitle">From raw idea to complete business blueprint in 3 simple steps</p>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="step-card glass-card text-center">
+            <div class="step-number">01</div>
+            <div class="step-icon"><i class="bi bi-lightbulb"></i></div>
+            <h3 class="step-title">Describe Your Idea</h3>
+            <p class="step-desc">Simply type your startup idea in plain language. No templates or forms needed. BlueprintAI understands context.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="step-card glass-card text-center step-featured">
+            <div class="step-number">02</div>
+            <div class="step-icon"><i class="bi bi-cpu-fill"></i></div>
+            <h3 class="step-title">AI Analyzes & Strategizes</h3>
+            <p class="step-desc">IBM Granite autonomously researches your market, analyzes competitors, and builds your complete strategy.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="step-card glass-card text-center">
+            <div class="step-number">03</div>
+            <div class="step-icon"><i class="bi bi-file-earmark-richtext"></i></div>
+            <h3 class="step-title">Download Your Blueprint</h3>
+            <p class="step-desc">Export your complete startup blueprint as PDF, DOCX, or share the investor pitch directly from the app.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── OUTPUT MODULES ─────────────────────────────────────── -->
+  <section class="section py-6" id="modules">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">22 Analysis Modules</span>
+        <h2 class="section-title">Everything in One Blueprint</h2>
+        <p class="section-subtitle">Each module is generated with real data, specific numbers, and actionable recommendations</p>
+      </div>
+      <div class="modules-grid" data-aos="fade-up" data-aos-delay="100">
+        {% set modules = [
+          ("🎯","Executive Summary"),("🔍","Problem Statement"),("💡","Solution & USP"),
+          ("👥","Target Audience"),("📊","Market Research"),("🏆","Competitor Analysis"),
+          ("📋","Business Model Canvas"),("💰","Revenue & Pricing"),("📢","Marketing Strategy"),
+          ("🎯","Go-To-Market Plan"),("📈","SWOT Analysis"),("⚠️","Risk Assessment"),
+          ("🏛️","Government Schemes"),("⚖️","Legal Compliance"),("🛠️","Tech Stack"),
+          ("🗺️","MVP Roadmap"),("💵","Financial Projections"),("🎤","Investor Pitch"),
+          ("📄","Executive Summary"),("🌱","Startup India Guide"),("🇮🇳","MSME Registration"),("✅","30-Day Action Plan")
+        ] %}
+        {% for icon, name in modules %}
+        <div class="module-pill">
+          <span class="module-icon">{{ icon }}</span>
+          <span class="module-name">{{ name }}</span>
+          <i class="bi bi-check-circle-fill module-check"></i>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ─────────────────────────────────────────── -->
+  <section class="section py-6 section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Loved by Founders</span>
+        <h2 class="section-title">What Startup Founders Say</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="testimonial-card glass-card h-100">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"BlueprintAI saved me 3 months of research. The market analysis and competitor breakdown was more detailed than what a consulting firm quoted ₹2 lakh for!"</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=8" alt="Founder" class="testi-avatar" />
+              <div>
+                <div class="testi-name">Arjun Sharma</div>
+                <div class="testi-role">Founder, AgriSense AI • Bengaluru</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="testimonial-card glass-card h-100 featured-testi">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The DPIIT registration guide and government scheme recommendations were incredibly specific. We secured ₹15 lakh from DST NIDHI using BlueprintAI's exact application strategy."</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=20" alt="Founder" class="testi-avatar" />
+              <div>
+                <div class="testi-name">Priya Menon</div>
+                <div class="testi-role">Co-founder, MediTrack • Chennai</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-card glass-card h-100">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Used the investor pitch module to prepare for Shark Tank India. The Q&A preparation section helped me answer every question the judges asked. Incredible tool!"</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/40?img=15" alt="Founder" class="testi-avatar" />
+              <div>
+                <div class="testi-name">Ravi Gupta</div>
+                <div class="testi-role">Founder, EduStack • Delhi NCR</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA SECTION ──────────────────────────────────────────── -->
+  <section class="cta-section py-6">
+    <div class="container">
+      <div class="cta-card glass-card text-center" data-aos="zoom-in">
+        <div class="cta-orb"></div>
+        <span class="section-badge mb-3">Start Free Today</span>
+        <h2 class="cta-title">Ready to Build Your Startup Blueprint?</h2>
+        <p class="cta-subtitle">Join 2,400+ founders who use BlueprintAI to validate ideas, secure funding, and grow faster.</p>
+        <a href="/chat" class="btn btn-hero-primary btn-lg mt-3">
+          <i class="bi bi-stars me-2"></i>Generate My Blueprint Now
+          <span class="btn-shine"></span>
+        </a>
+        <div class="cta-trust mt-4">
+          <span><i class="bi bi-shield-check text-success me-1"></i>No signup required</span>
+          <span><i class="bi bi-lightning text-warning me-1"></i>Results in 30 seconds</span>
+          <span><i class="bi bi-cpu text-info me-1"></i>Powered by IBM Granite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ───────────────────────────────────────────────── -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <span class="brand-text">Blueprint<span class="brand-ai">AI</span></span>
+          </div>
+          <p class="footer-desc">AI-powered startup blueprint generator. Transform your idea into a complete business strategy in seconds using IBM Granite.</p>
+          <div class="footer-tech-badge">
+            <i class="bi bi-cpu-fill me-1"></i>Powered by IBM watsonx.ai &amp; IBM Granite
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">Product</h6>
+          <ul class="footer-links">
+            <li><a href="/chat">AI Chat</a></li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="#features">Features</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">Resources</h6>
+          <ul class="footer-links">
+            <li><a href="#">Startup India Guide</a></li>
+            <li><a href="#">MSME Registration</a></li>
+            <li><a href="#">Funding Database</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <h6 class="footer-heading">Built With</h6>
+          <ul class="footer-links">
+            <li><a href="https://www.ibm.com/watsonx" target="_blank">IBM watsonx.ai</a></li>
+            <li><a href="https://www.ibm.com/granite" target="_blank">IBM Granite</a></li>
+            <li><a href="https://flask.palletsprojects.com" target="_blank">Python Flask</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <span class="footer-copy">© 2024 BlueprintAI. Built for IBM Internship. Powered by IBM Granite.</span>
+        <div class="footer-badges">
+          <span class="fbadge"><i class="bi bi-cpu me-1"></i>IBM Granite</span>
+          <span class="fbadge"><i class="bi bi-cloud me-1"></i>watsonx.ai</span>
+          <span class="fbadge"><i class="bi bi-flask me-1"></i>Python Flask</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
