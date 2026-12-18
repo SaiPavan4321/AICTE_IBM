@@ -1,7 +1,8 @@
 # 🚀 BlueprintAI – Startup Blueprint Generator
 
 > **AI-powered startup consultant** that transforms any startup idea into a complete, production-ready business blueprint — powered by **IBM watsonx.ai** and **IBM Granite** foundation models.
-
+---
+**🌐 Live Demo:** [https://blueprint-ai-3lc1.onrender.com/](https://blueprint-ai-3lc1.onrender.com/)
 ---
 
 ## ✨ Features
